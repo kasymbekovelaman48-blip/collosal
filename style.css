@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  h1 {
+    color: white;
+  }
+  button {
+    padding: 5px 10px;
+    background-color: rgba(255, 255, 255, 0.1);
+
+    border: none;
+    color: white;
+  }
+}
+.header-nav {
+  display: flex;
+  gap: 40px;
+}
+
+body {
+  background-color: rgba(11, 11, 34, 1);
+  color: white;
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 70px;
+  margin-bottom: 70px;
+  text-align: center;
+  gap: 15px;
+
+  h3 {
+    color: rgba(102, 255, 163, 1);
+  }
+
+  span {
+    display: flex;
+    gap: 10px;
+    button {
+      padding: 5px 10px;
+      color: white;
+      border: none;
+    }
+    .btn1 {
+      background: rgba(96, 22, 252, 1);
+    }
+    .btn2 {
+      background: rgba(255, 255, 255, 0.1);
+    }
+  }
+}
+
+.card {
+  .card-container {
+    display: flex;
+    flex-direction: column;
+    width: 328px;
+    height: 276px;
+    background: rgba(255, 255, 255, 0.05);
+    gap: 15px;
+    padding: 30px;
+    line-height: 1.8;
+
+    h1 {
+      font-size: 18px;
+    }
+  }
+}
+
+.gl {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 250px;
+}
+.footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: 70px;
+  gap: 60px;
+}
